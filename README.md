@@ -201,19 +201,26 @@ Based on the findings:
 
 
 
-olist-ecommerce-analysis/
+**What this section explains:**
+- `README.md` – Project documentation.
+- `olist_ecommerce_analysis.sql` – SQL queries and analysis.
+- `Olist_Ecommerce_Dashboard.pbix` – Power BI dashboard.
+- `results/` – Eight exported CSV files.
+- `screenshots/` – Three dashboard screenshots.
 
-|
+## **11. Power BI Dashboard
 
-|--README.md
+### Sales Overview
+![Sales Overview](screenshots/sales_overview.png)
 
-|
+### Customer & Delivery
+![Customer and Delivery](screenshots/customer_delivery.png)
 
-|\_\_olist\_ecommerce\_analysis.sql
+### Seller & Geography
+![Seller and Geography](screenshots/seller_geography.png)
 
 
-
-#### **11. Conclusion**
+#### **12. Conclusion**
 
 
 
