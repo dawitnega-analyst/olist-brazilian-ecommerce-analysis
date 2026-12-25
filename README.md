@@ -8,7 +8,7 @@
 
 This project analyzes the Olist Brazilian E-commerce Public Dataset using MySQL 8.0.
 
-The objective is to investigate sales performance, customer purchasing behavior, product categories, payment method, delivery performance, customer satisfaction, seller performance, and geographic trends.
+The objective is to investigate sales performance, customer purchasing behavior, product categories, payment methods, delivery performance, customer satisfaction, seller performance, and geographic trends.
 
 The project demonstrates practical SQL skills, including data cleaning, data quality assessment, exploratory data analysis (EDA), aggregations, joins, Common Table Expressions (CTEs), window functions, and business insight development.
 
@@ -122,7 +122,7 @@ The analysis covered eight areas:
 **Customer Behavior**
 
 * Approximately 96.88% of customers placed only one order during the observed dataset period.
-* Repeat purchasing was relatively limited
+* Repeat purchasing was relatively limited.
 
 
 
@@ -166,8 +166,8 @@ The analysis covered eight areas:
 
 **Geographic Performance**
 
-* Sao Paulo was the leading in customer orders and revenue.
-* Sao Paulo also has the largest seller presence and seller revenue contribution.
+* ão Paulo led in customer orders and revenue.
+* São Paulo also had the largest seller presence and seller revenue contribution.
 
 
 
@@ -192,7 +192,7 @@ Based on the findings:
 
 * Customer purchasing behavior reflects the observed dataset period and should not be interpreted as lifetime customer retention.
 * The 2016 and 2018 data cover partial calendar years. Year-over-year revenue growth therefore uses a January-August comparison.
-* Review scored are associated with orders, not necessarily individual products. Category-level review analysis can therefore reflect the overall order experience.
+* Review scores are associated with orders, not necessarily individual products. Category-level review analysis can therefore reflect the overall order experience.
 * Geographic inconsistencies were identified and retained rather than automatically removed.
 
 
