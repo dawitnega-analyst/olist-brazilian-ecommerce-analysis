@@ -208,16 +208,16 @@ Based on the findings:
 - `results/` – Eight exported CSV files.
 - `screenshots/` – Three dashboard screenshots.
 
-## **11. Power BI Dashboard
+#### **11. Power BI Dashboard**
 
 ### Sales Overview
-![Sales Overview](screenshots/Sales_Overview.png)
+![Sales Overview](screenshots/Sales_Overview.png.png)
 
 ### Customer & Delivery
-![Customer & Delivery](screenshots/Customer_Delivery.png)
+![Customer & Delivery](screenshots/Customer_Delivery.png.png)
 
 ### Seller & Geography
-![Seller & Geography](screenshots/Seller_Geography.png)
+![Seller & Geography](screenshots/Seller_Geography.png.png)
 
 
 #### **12. Conclusion**
