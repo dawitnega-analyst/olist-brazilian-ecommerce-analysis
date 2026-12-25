@@ -211,13 +211,13 @@ Based on the findings:
 ## **11. Power BI Dashboard
 
 ### Sales Overview
-![Sales Overview](screenshots/sales_overview.png)
+![Sales Overview](Screenshots/Sales_Overview.png)
 
 ### Customer & Delivery
-![Customer and Delivery](screenshots/customer_delivery.png)
+![Customer & Delivery](Screenshots/Customer_Delivery.png)
 
 ### Seller & Geography
-![Seller and Geography](screenshots/seller_geography.png)
+![Seller & Geography](Screenshots/Seller_Geography.png)
 
 
 #### **12. Conclusion**
