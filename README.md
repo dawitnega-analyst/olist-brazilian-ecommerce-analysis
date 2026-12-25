@@ -166,7 +166,7 @@ The analysis covered eight areas:
 
 **Geographic Performance**
 
-* ão Paulo led in customer orders and revenue.
+* São Paulo led in customer orders and revenue.
 * São Paulo also had the largest seller presence and seller revenue contribution.
 
 
