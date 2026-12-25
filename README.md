@@ -201,22 +201,22 @@ Based on the findings:
 
 
 
-**What this section explains:**
 - `README.md` – Project documentation.
 - `olist_ecommerce_analysis.sql` – SQL queries and analysis.
 - `Olist_Ecommerce_Dashboard.pbix` – Power BI dashboard.
 - `results/` – Eight exported CSV files.
 - `screenshots/` – Three dashboard screenshots.
-
+    
+    
 #### **11. Power BI Dashboard**
 
-### Sales Overview
+#### 11.1 Sales Overview
 ![Sales Overview](screenshots/Sales_Overview.png.png)
 
-### Customer & Delivery
+#### 11.2 Customer & Delivery
 ![Customer & Delivery](screenshots/Customer_Delivery.png.png)
 
-### Seller & Geography
+#### 11.3 Seller & Geography
 ![Seller & Geography](screenshots/Seller_Geography.png.png)
 
 
